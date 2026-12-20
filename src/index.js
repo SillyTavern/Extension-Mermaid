@@ -51,6 +51,6 @@ jQuery(() => {
     mermaid.initialize({
         theme: 'dark',
         startOnLoad: false,
-        securityLevel: 'loose',
+        securityLevel: 'strict',
     });
 });
