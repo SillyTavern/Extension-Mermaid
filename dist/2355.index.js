@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkextension_mermaid=self.webpackChunkextension_mermaid||[]).push([[2355],{2355(e,n,s){s.d(n,{createEventModelingServices:()=>i.g});var i=s(2688);s(4954)}}]);
